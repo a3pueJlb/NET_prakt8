@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\CarService.DAL\CarService.DAL.csproj" />
+    <ProjectReference Include="..\CarService.BLL\CarService.BLL.csproj" />
   </ItemGroup>
 
 </Project>

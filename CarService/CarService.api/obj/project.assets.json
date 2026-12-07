@@ -2,6 +2,35 @@
   "version": 4,
   "targets": {
     "net10.0": {
+      "MediatR/12.5.0": {
+        "type": "package",
+        "dependencies": {
+          "MediatR.Contracts": "[2.0.1, 3.0.0)"
+        },
+        "compile": {
+          "lib/net6.0/MediatR.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/MediatR.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "MediatR.Contracts/2.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/MediatR.Contracts.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/MediatR.Contracts.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.15": {
         "type": "package",
         "dependencies": {
@@ -454,6 +483,20 @@
           }
         }
       },
+      "CarService.BLL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "CarService.DAL": "1.0.0",
+          "MediatR": "12.5.0"
+        },
+        "compile": {
+          "bin/placeholder/CarService.BLL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CarService.BLL.dll": {}
+        }
+      },
       "CarService.DAL/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -470,6 +513,37 @@
     }
   },
   "libraries": {
+    "MediatR/12.5.0": {
+      "sha512": "vqm2H8/nqL5NAJHPhsG1JOPwfkmbVrPyh4svdoRzu+uZh6Ex7PRoHBGsLYC0/RWCEJFqD1ohHNpteQvql9OktA==",
+      "type": "package",
+      "path": "mediatr/12.5.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "gradient_128x128.png",
+        "lib/net6.0/MediatR.dll",
+        "lib/net6.0/MediatR.xml",
+        "lib/netstandard2.0/MediatR.dll",
+        "lib/netstandard2.0/MediatR.xml",
+        "mediatr.12.5.0.nupkg.sha512",
+        "mediatr.nuspec"
+      ]
+    },
+    "MediatR.Contracts/2.0.1": {
+      "sha512": "FYv95bNT4UwcNA+G/J1oX5OpRiSUxteXaUt2BJbRSdRNiIUNbggJF69wy6mnk2wYToaanpdXZdCwVylt96MpwQ==",
+      "type": "package",
+      "path": "mediatr.contracts/2.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "gradient_128x128.png",
+        "lib/netstandard2.0/MediatR.Contracts.dll",
+        "lib/netstandard2.0/MediatR.Contracts.xml",
+        "mediatr.contracts.2.0.1.nupkg.sha512",
+        "mediatr.contracts.nuspec"
+      ]
+    },
     "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.15": {
       "sha512": "Y8VbPrQuABpTkMrqO/K2URdfqBBheri/YDcB+sO530arpqsy7vsd/go/YfEP8XaRkACWPQV2gPxedl7dnxp0zg==",
       "type": "package",
@@ -974,6 +1048,11 @@
         "system.identitymodel.tokens.jwt.nuspec"
       ]
     },
+    "CarService.BLL/1.0.0": {
+      "type": "project",
+      "path": "../CarService.BLL/CarService.BLL.csproj",
+      "msbuildProject": "../CarService.BLL/CarService.BLL.csproj"
+    },
     "CarService.DAL/1.0.0": {
       "type": "project",
       "path": "../CarService.DAL/CarService.DAL.csproj",
@@ -982,7 +1061,7 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "CarService.DAL >= 1.0.0",
+      "CarService.BLL >= 1.0.0",
       "Microsoft.AspNetCore.Authentication.JwtBearer >= 10.0.15",
       "Microsoft.AspNetCore.OpenApi >= 10.0.15",
       "Scalar.AspNetCore >= 3.4.1"
@@ -995,11 +1074,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.api\\CarService.api.csproj",
+      "projectUniqueName": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.api\\CarService.api.csproj",
       "projectName": "CarService.api",
-      "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.api\\CarService.api.csproj",
+      "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.api\\CarService.api.csproj",
       "packagesPath": "C:\\Users\\MuxaJlu4\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.api\\obj\\",
+      "outputPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.api\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1021,8 +1100,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\CarService.DAL.csproj": {
-              "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.DAL\\CarService.DAL.csproj"
+            "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.BLL\\CarService.BLL.csproj": {
+              "projectPath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.BLL\\CarService.BLL.csproj"
             }
           }
         }

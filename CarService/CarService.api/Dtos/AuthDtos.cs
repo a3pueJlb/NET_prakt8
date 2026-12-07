@@ -15,11 +15,3 @@ public record LoginDto(
     [Required] string Password);
 
 public record TokenDto(string AccessToken, DateTime ExpiresAt);
-
-public record MeDto(
-    int UserId,
-    string Email,
-    string Role,
-    int? ClientId,
-    string? FullName,
-    string? Phone);

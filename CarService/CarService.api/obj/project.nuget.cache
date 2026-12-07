@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "yu3eXA0U1pQ=",
+  "dgSpecHash": "uzkuxcrEbN0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab7\\CarService\\CarService.api\\CarService.api.csproj",
+  "projectFilePath": "C:\\Users\\MuxaJlu4\\Desktop\\ВНТУ\\C.3 S.1\\РПЗП .NET\\Lab8\\CarService\\CarService.api\\CarService.api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\mediatr\\12.5.0\\mediatr.12.5.0.nupkg.sha512",
+    "C:\\Users\\MuxaJlu4\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.15\\microsoft.aspnetcore.authentication.jwtbearer.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
     "C:\\Users\\MuxaJlu4\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",

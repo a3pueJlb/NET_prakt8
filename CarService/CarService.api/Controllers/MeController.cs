@@ -1,10 +1,9 @@
-﻿using CarService.Api.Auth;
-using CarService.Api.Dtos;
-using CarService.Api.Errors;
-using CarService.DAL.Data;
+﻿// MeController.cs
+using CarService.BLL.Dtos;
+using CarService.BLL.Features.Me;
+using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace CarService.Api.Controllers;
 
@@ -13,37 +12,12 @@ namespace CarService.Api.Controllers;
 [Authorize]
 public class MeController : ControllerBase
 {
-    private readonly AppDbContext _db;
+    private readonly IMediator _mediator;
+    public MeController(IMediator mediator) => _mediator = mediator;
 
-    public MeController(AppDbContext db)
-    {
-        _db = db;
-    }
-
-    // GET /api/me
     [HttpGet]
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]
-    public async Task<ActionResult<MeDto>> Get(CancellationToken ct)
-    {
-        var userId = User.GetUserId();
-
-        var user = await _db.Users
-            .AsNoTracking()
-            .Include(u => u.Role)
-            .FirstOrDefaultAsync(u => u.Id == userId, ct)
-            ?? throw new NotFoundException("Користувач", userId);
-
-        var client = await _db.Clients
-            .AsNoTracking()
-            .FirstOrDefaultAsync(c => c.UserId == userId, ct);
-
-        return new MeDto(
-            user.Id,
-            user.Email,
-            user.Role.Name,
-            client?.Id,
-            client?.FullName,
-            client?.Phone);
-    }
+    public async Task<ActionResult<MeDto>> Get(CancellationToken ct) =>
+        await _mediator.Send(new GetMeQuery(), ct);
 }

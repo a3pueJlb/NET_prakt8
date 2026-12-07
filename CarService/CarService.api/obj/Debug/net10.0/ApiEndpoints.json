@@ -59,7 +59,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.MeDto",
+        "Type": "CarService.BLL.Dtos.MeDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -108,7 +108,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.ClientListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.ClientListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -182,7 +182,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.WorkOrderListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.WorkOrderListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -229,7 +229,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.MeDto",
+        "Type": "CarService.BLL.Dtos.MeDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -289,7 +289,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.WorkOrderListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.WorkOrderListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -318,7 +318,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[CarService.Api.Dtos.ServiceCategoryDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[CarService.BLL.Dtos.ServiceCategoryDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -338,13 +338,13 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.SaveServiceCategoryDto",
+        "Type": "CarService.BLL.Dtos.SaveServiceCategoryDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.ServiceCategoryDto",
+        "Type": "CarService.BLL.Dtos.ServiceCategoryDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -406,7 +406,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.ServiceCategoryDto",
+        "Type": "CarService.BLL.Dtos.ServiceCategoryDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -440,7 +440,7 @@
       },
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.SaveServiceCategoryDto",
+        "Type": "CarService.BLL.Dtos.SaveServiceCategoryDto",
         "IsRequired": true
       }
     ],
@@ -571,7 +571,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[CarService.Api.Dtos.ServiceListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[CarService.BLL.Dtos.ServiceListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -631,7 +631,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.ServiceListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.ServiceListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -660,13 +660,13 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.SaveServiceDto",
+        "Type": "CarService.BLL.Dtos.SaveServiceDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.ServiceDetailsDto",
+        "Type": "CarService.BLL.Dtos.ServiceDetailsDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -737,7 +737,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.ServiceDetailsDto",
+        "Type": "CarService.BLL.Dtos.ServiceDetailsDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -771,7 +771,7 @@
       },
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.SaveServiceDto",
+        "Type": "CarService.BLL.Dtos.SaveServiceDto",
         "IsRequired": true
       }
     ],
@@ -902,8 +902,12 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Void",
-        "MediaTypes": [],
+        "Type": "CarService.BLL.Dtos.ServiceEstimateDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
         "StatusCode": 200
       },
       {
@@ -933,7 +937,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.ServiceDetailsDto",
+        "Type": "CarService.BLL.Dtos.ServiceDetailsDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -973,7 +977,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.UserListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.UserListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1016,7 +1020,7 @@
       },
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.ChangeRoleDto",
+        "Type": "CarService.BLL.Dtos.ChangeRoleDto",
         "IsRequired": true
       }
     ],
@@ -1114,7 +1118,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.PagedResult\u00601[[CarService.Api.Dtos.WorkOrderListItemDto, CarService.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "CarService.BLL.Common.PagedResult\u00601[[CarService.BLL.Dtos.WorkOrderListItemDto, CarService.BLL, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1152,13 +1156,13 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.CreateWorkOrderDto",
+        "Type": "CarService.BLL.Dtos.CreateWorkOrderDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.WorkOrderDetailsDto",
+        "Type": "CarService.BLL.Dtos.WorkOrderDetailsDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1192,6 +1196,15 @@
           "text/json"
         ],
         "StatusCode": 404
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 409
       }
     ]
   },
@@ -1211,7 +1224,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.WorkOrderDetailsDto",
+        "Type": "CarService.BLL.Dtos.WorkOrderDetailsDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1437,13 +1450,13 @@
       },
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.AddWorkOrderLineDto",
+        "Type": "CarService.BLL.Dtos.AddWorkOrderLineDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "CarService.Api.Dtos.WorkOrderLineDto",
+        "Type": "CarService.BLL.Dtos.WorkOrderLineDto",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -1518,7 +1531,7 @@
       },
       {
         "Name": "dto",
-        "Type": "CarService.Api.Dtos.UpdateWorkOrderLineDto",
+        "Type": "CarService.BLL.Dtos.UpdateWorkOrderLineDto",
         "IsRequired": true
       }
     ],
@@ -1693,6 +1706,15 @@
           "text/json"
         ],
         "StatusCode": 409
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 422
       }
     ]
   }

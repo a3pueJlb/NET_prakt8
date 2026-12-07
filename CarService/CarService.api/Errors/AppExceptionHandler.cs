@@ -1,4 +1,6 @@
-﻿using Microsoft.AspNetCore.Diagnostics;
+﻿using System.ComponentModel.DataAnnotations;
+using CarService.BLL.Common;
+using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CarService.Api.Errors;
@@ -23,6 +25,7 @@ public class AppExceptionHandler : IExceptionHandler
     {
         var (status, title) = exception switch
         {
+            ValidationException => (StatusCodes.Status400BadRequest, "Некоректні дані"),
             ForbiddenException => (StatusCodes.Status403Forbidden, "Доступ заборонено"),
             NotFoundException => (StatusCodes.Status404NotFound, "Запис не знайдено"),
             ConflictException => (StatusCodes.Status409Conflict, "Конфлікт зі станом даних"),

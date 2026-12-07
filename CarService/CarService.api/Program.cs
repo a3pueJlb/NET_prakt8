@@ -1,8 +1,8 @@
-using System.Text;
-using System.Text.Json.Serialization;
 using CarService.Api.Auth;
 using CarService.Api.Errors;
-using CarService.Api.Pricing;
+using CarService.BLL.Common;
+using CarService.BLL.Features.Services;
+using CarService.BLL.Pricing;
 using CarService.DAL.Data;
 using CarService.DAL.Entities;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -10,6 +10,8 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Scalar.AspNetCore;
+using System.Text;
+using System.Text.Json.Serialization;
 
 namespace CarService.Api;
 
@@ -52,6 +54,14 @@ public class Program
             .AddPolicy(Policies.StaffOnly, policy =>
                 policy.RequireRole(RoleNames.Admin, RoleNames.Staff));
 
+        builder.Services.AddMediatR(cfg =>
+            cfg.RegisterServicesFromAssemblyContaining<GetServicesQuery>());
+
+        builder.Services.AddHttpContextAccessor();
+        builder.Services.AddScoped<ICurrentUser, CurrentUser>();
+        builder.Services.AddSingleton(TimeProvider.System);
+        builder.Services.AddSingleton<IServicePriceCalculator, ServicePriceCalculator>();
+
         builder.Services.AddControllers()
             .AddJsonOptions(options =>
                 options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
@@ -64,8 +74,6 @@ public class Program
 
         builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseSqlite(builder.Configuration.GetConnectionString("Default")));
-
-        builder.Services.AddSingleton<IServicePriceCalculator, ServicePriceCalculator>();
 
         var app = builder.Build();
 

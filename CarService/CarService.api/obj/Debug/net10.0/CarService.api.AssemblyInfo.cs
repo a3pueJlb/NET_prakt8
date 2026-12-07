@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarService.api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd3b7bad00865bb88d11540b873528040b33e0f3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+365e57a8e19480b1cd6b1f88bcf4c59c470d9e3b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarService.api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarService.api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

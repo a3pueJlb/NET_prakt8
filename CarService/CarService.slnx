@@ -1,4 +1,6 @@
 <Solution>
-  <Project Path="CarService.api/CarService.api.csproj" DisplayName="CarService.Api" />
+  <Project Path="CarService.api/CarService.api.csproj" />
+  <Project Path="CarService.BLL/CarService.BLL.csproj" Id="bd8a4bce-8f01-44ae-aec6-8377a42e89fa" />
   <Project Path="CarService.DAL/CarService.DAL.csproj" />
+  <Project Path="CarService.Tests/CarService.Tests.csproj" Id="9c9fb7eb-c3e4-4a60-8c1f-4417c80e69d9" />
 </Solution>
